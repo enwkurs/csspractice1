@@ -1,0 +1,8 @@
+/* CSS Selector */
+body, html {
+    /* CSS Declaration = {} */
+    /* CSS Rule = property: value; 
+    Property = background-color:
+    Value = purple */
+    background-color: plum;
+}
